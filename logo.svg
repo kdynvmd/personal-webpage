@@ -1,0 +1,14 @@
+<svg width="200" height="100" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background for better visibility -->
+  <rect width="200" height="100" fill="transparent"/>
+  
+  <!-- G letter in blue -->
+  <text x="40" y="70" font-family="Arial, sans-serif" font-size="60" font-weight="bold" fill="#007bff">G</text>
+  
+  <!-- H letter in gray with slight upward slant for optimism -->
+  <text x="80" y="70" font-family="Arial, sans-serif" font-size="60" font-weight="bold" fill="#6c757d" transform="rotate(5 80 70)">H</text>
+  
+  <!-- Subtle shadow for empathetic feel -->
+  <text x="41" y="71" font-family="Arial, sans-serif" font-size="60" font-weight="bold" fill="#e9ecef" opacity="0.3">G</text>
+  <text x="81" y="71" font-family="Arial, sans-serif" font-size="60" font-weight="bold" fill="#e9ecef" opacity="0.3" transform="rotate(5 81 71)">H</text>
+</svg>
